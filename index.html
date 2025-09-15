@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CandleShop | Tienda de Velas</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+    <header>
+    <h1>CandleShop</h1>
+    <div class="carrito">
+        Cantidad de productos seleccionados: <span id="contadorCarrito">0</span> 
+    </div>
+    </header>
+
+    <main>
+        <section class="productos">
+            <div class="card" data-id="1" data-precio="20100">
+                <img src="assets/lavandavela.jpeg" alt="Producto 1">
+                <h3>Producto 1</h3>
+                <p>$20100</p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-id="2" data-precio="17500">
+                <img src="assets/honeyvela.jpeg" alt="Producto 2">
+                <h3>Producto 2</h3>
+                <p>$17500</p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-id="3" data-precio="21200">
+                <img src="assets/peachmagnoliavela.jpeg" alt="Producto 3">
+                <h3>Producto 3</h3>
+                <p>$21200</p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-id="4" data-precio="28500">
+                <img src="assets/pistacciovela.jpeg" alt="Producto 4">
+                <h3>Producto 4</h3>
+                <p>$28500</p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+
+            <div class="card" data-id="5" data-precio="25000">
+                <img src="assets/rosevela.jpeg" alt="Producto 5">
+                <h3>Producto 5</h3>
+                <p>$25000</p>
+                <button class="btn-agregar">Agregar al carrito</button>
+            </div>
+        </section>
+
+        <section class="carrito-section">
+            <h2>Mi carrito</h2>
+            <ul id="listaCarrito"></ul>
+            <p id="totalCarrito">Total: $0</p>
+            <button id="vaciarCarrito">Vaciar Carrito</button>
+        </section>
+    </main>
+</body>
+</html>
